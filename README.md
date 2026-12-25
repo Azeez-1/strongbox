@@ -1,5 +1,6 @@
 # Strongbox
 [![CI](https://github.com/Azeez-1/strongbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Azeez-1/strongbox/actions/workflows/ci.yml)
+
 A zero-knowledge, local-first password manager. A learning and portfolio project in secure design, built in public milestones.
 
 > **Status: milestone 1 (crypto core).** Do not store real passwords in this yet. It has not been independently reviewed.
